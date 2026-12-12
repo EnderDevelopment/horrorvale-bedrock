@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "TerrorNocturno",
+  "texture_name": "atlas.entities",
+  "texture_data": {
+    "watcher": {
+      "textures": "textures/entity/watcher"
+    }
+  }
+}
